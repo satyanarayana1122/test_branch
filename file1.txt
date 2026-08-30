@@ -1,2 +1,13 @@
-shhdhdhhdhdh
-djjdhhdhfd
+#include<stdio.h>
+#include<conio.h>
+
+void main()
+
+int a,b,c;
+
+a=14,
+b=16,
+
+int c=a+b
+
+printf("the value of a and b is ":c)
